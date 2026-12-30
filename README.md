@@ -190,3 +190,7 @@ swift test
 ## License
 
 MIT
+
+---
+
+CI macOS runner 策略（日常 `macos-15-intel` + 每日 `macos-26` arm64 回归）见 [`docs/ci-runners.md`](docs/ci-runners.md)。
